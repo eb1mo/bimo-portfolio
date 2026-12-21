@@ -1,0 +1,48 @@
+---
+import { work, experience, education, certifications, email, linkedin, github } from '../content';
+import '../resume.css';
+import '@fontsource-variable/dm-sans';
+import '@fontsource-variable/newsreader/standard.css';
+const phone = '+977 9845802154';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bimochan Poudel | Resume</title>
+  </head>
+  <body>
+    <main class="resume">
+      <header>
+        <h1>Bimochan Poudel</h1>
+        <p class="role">Chief Technology Officer | Software Engineer</p>
+        <p class="contact">Kathmandu, Nepal | {phone} | <a href={'mailto:' + email}>{email}</a><br /><a href={linkedin}>linkedin.com/in/bimochan</a> | <a href={github}>github.com/eb1mo</a> | bimochanpoudel.com.np</p>
+      </header>
+      <section>
+        <h2>Professional Summary</h2>
+        <p>Software engineer and CTO with experience leading product delivery, building web platforms, supporting IT infrastructure, and working across sustainability, environmental assessment, tourism, and business software. Hands-on with product development, technical operations, troubleshooting, and cross-functional delivery.</p>
+      </section>
+      <section>
+        <h2>Experience</h2>
+        {experience.map(item => <article><div class="heading"><h3>{item.title} | {item.company}</h3><span>{item.period}</span></div><p>{item.description}</p></article>)}
+      </section>
+      <section>
+        <h2>Education</h2>
+        {education.map(item => <article class="compact"><div class="heading"><h3>{item.qualification} | {item.school}</h3><span>{item.detail}</span></div></article>)}
+      </section>
+      <section>
+        <h2>Selected Projects</h2>
+        <ul class="projects">{work.slice(0, 4).map(item => <li><strong>{item.title}</strong> | {item.summary}</li>)}</ul>
+      </section>
+      <section>
+        <h2>Certifications and Training</h2>
+        <ul class="columns">{certifications.map(item => <li>{item.title}</li>)}</ul>
+      </section>
+      <section>
+        <h2>Skills</h2>
+        <p>Technical leadership | Web development | Product delivery | IT infrastructure | Troubleshooting | Networking | Linux | Cybersecurity fundamentals | Database management | JavaScript | TypeScript | Python | React | Next.js | MongoDB | AWS fundamentals | Content and visual design</p>
+      </section>
+    </main>
+  </body>
+</html>

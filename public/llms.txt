@@ -1,0 +1,21 @@
+# Bimochan Poudel
+
+> Portfolio of Bimochan Poudel, software engineer and Chief Technology Officer at Neutrotex in Kathmandu, Nepal.
+
+## Primary pages
+
+- [Portfolio homepage](https://www.bimochanpoudel.com.np/): current role, projects, experience, education, expertise and contact details.
+- [Markdown portfolio](https://www.bimochanpoudel.com.np/md): plain-text version of the portfolio for AI agents and text-first readers.
+- [ATS resume PDF](https://www.bimochanpoudel.com.np/resume.pdf): downloadable one-page resume.
+
+## Identity and current work
+
+Bimochan Poudel is CTO at Neutrotex, a Kathmandu IT and product company. He has held the role since August 2025 and leads engineering and product delivery across web and sustainability platforms.
+
+Current Neutrotex work includes CarbonRP, Nepscape, YatraX, Messenger Nepal, the EIA Tool, Bhumi Bank, Phoenix Books and Our Destiny.
+
+## Links
+
+- [LinkedIn](https://www.linkedin.com/in/bimochan/)
+- [GitHub](https://github.com/eb1mo)
+- [Neutrotex](https://neutrotex.com/)

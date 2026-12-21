@@ -1,0 +1,27 @@
+---
+import { work, experience, education, certifications, expertise, email, linkedin, github } from '../content';
+import '../md.css';
+import '@fontsource-variable/newsreader/standard.css';
+import '@fontsource/ibm-plex-mono/latin-400.css';
+---
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8" /><meta name="viewport" content="width=device-width" /><meta name="description" content="Markdown view of Bimochan Poudel's portfolio" /><title>Bimochan Poudel | Markdown Portfolio</title></head>
+  <body><main>
+    <nav><a href="/">visual portfolio</a><span><a href="/portfolio.md" download="Bimochan-Poudel-Portfolio.md">download .md</a> · view: markdown</span></nav>
+    <article>
+      <p class="muted"># PORTFOLIO.md</p>
+      <h1>Bimochan Poudel</h1>
+      <p class="lead">Software engineer and Chief Technology Officer at Neutrotex in Kathmandu, Nepal.</p>
+      <hr />
+      <h2>## How I help teams build</h2>{expertise.map(group => <><h3>{group.title}</h3><ul>{group.items.map(item => <li>{item}</li>)}</ul></>)}
+      <h2>## While at Neutrotex</h2>
+      <ul>{work.map(item => <li><a href={item.link}>{item.title}</a> ({item.year})<br /><span>{item.summary}</span></li>)}</ul>
+      <h2>## Experience</h2><ul>{experience.map(item => <li><strong>{item.title}, {item.company}</strong> <small>{item.period}</small><br /><span>{item.description}</span></li>)}</ul>
+      <h2>## About me</h2><p>I’m Bimochan, a software engineer and CTO based in Kathmandu. I completed my BSc. CSIT from Prime College in 2026 with 73%.</p><p>Since August 2025, I’ve led engineering and product delivery at Neutrotex across CarbonRP, the EIA Tool, YatraX, Nepscape and Messenger Nepal.</p>
+      <h2>## Education</h2><ul>{education.map(item => <li><strong>{item.qualification}</strong>, {item.school} <small>{item.detail}</small></li>)}</ul>
+      <h2>## Certificates and training</h2><ul>{certifications.map(item => <li>{item.url ? <a href={item.url}>{item.title}</a> : item.title}</li>)}</ul>
+      <h2>## Contact</h2><p><a href={'mailto:' + email}>{email}</a><br /><a href={linkedin}>LinkedIn</a> · <a href={github}>GitHub</a></p>
+    </article>
+  </main></body>
+</html>

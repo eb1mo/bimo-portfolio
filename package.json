@@ -1,0 +1,20 @@
+{
+  "name": "bimochan-portfolio",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev --host",
+    "build": "astro build",
+    "preview": "astro preview",
+    "test": "node tests/portfolio.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/newsreader": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "astro": "^7.5.2"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.62.1"
+  }
+}

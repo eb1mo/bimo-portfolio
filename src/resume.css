@@ -1,0 +1,22 @@
+@page { size: A4; margin: 14mm 15mm; }
+:root { color: #111; background: #fff; font-family: 'DM Sans Variable', Arial, sans-serif; font-size: 9pt; line-height: 1.34; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.resume { max-width: 800px; margin: 0 auto; }
+header { border-bottom: 2px solid #111; padding-bottom: 12px; }
+h1 { font-family: 'DM Sans Variable', Arial, sans-serif; font-size: 25pt; font-weight: 700; letter-spacing: -.04em; line-height: 1; margin: 0; }
+.role { font-size: 11pt; margin: 4px 0 7px; font-weight: 650; }
+.contact { margin: 0; font-size: 8.2pt; line-height: 1.45; }
+a { color: inherit; text-decoration: none; }
+section { margin-top: 13px; break-inside: avoid; }
+h2 { color: #111; font-size: 8.5pt; font-weight: 750; text-transform: uppercase; letter-spacing: .12em; border-bottom: 1px solid #777; padding-bottom: 4px; margin: 0 0 7px; }
+h3 { font-size: 8.8pt; font-weight: 700; margin: 0; }
+p { margin: 3px 0 0; }
+article { margin: 0 0 8px; break-inside: avoid; }
+.heading { display: flex; justify-content: space-between; gap: 15px; }
+.heading span { white-space: nowrap; font-size: 7.8pt; color: #4b4a45; }
+.compact { margin-bottom: 3px; }
+ul { margin: 3px 0 0; padding-left: 15px; }
+li { margin: 1px 0; }
+.columns, .projects { columns: 2; column-gap: 28px; }
+@media print { .resume { max-width: none; } }
