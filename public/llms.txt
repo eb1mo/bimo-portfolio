@@ -6,7 +6,7 @@
 
 - [Portfolio homepage](https://www.bimochanpoudel.com.np/): current role, projects, experience, education, expertise and contact details.
 - [Markdown portfolio](https://www.bimochanpoudel.com.np/md): plain-text version of the portfolio for AI agents and text-first readers.
-- [ATS resume PDF](https://www.bimochanpoudel.com.np/resume.pdf): downloadable one-page resume.
+- [ATS resume PDF](https://www.bimochanpoudel.com.np/Bimochan-Poudel-Resume.pdf): downloadable one-page resume.
 
 ## Identity and current work
 
