@@ -1,10 +1,8 @@
 ---
 import { Image, getImage } from 'astro:assets';
 import '@fontsource-variable/dm-sans';
-import '@fontsource-variable/newsreader/standard.css';
 import '@fontsource/ibm-plex-mono/latin-400.css';
 import '../style.css';
-import mountains from '../assets/himalayas.png';
 import portrait from '../assets/bimo_insta_dp.jpg';
 import Icon from '../components/Icon.astro';
 import { work, experience, education, certifications, expertise, email, linkedin, github } from '../content';
@@ -12,7 +10,7 @@ import { work, experience, education, certifications, expertise, email, linkedin
 const title = 'Bimochan Poudel | CTO at Neutrotex';
 const description = 'I lead engineering at Neutrotex in Kathmandu, Nepal. Explore my work in web development, climate software and travel.';
 const canonical = new URL('/', Astro.site);
-const shareImage = await getImage({ src: mountains, width: 1200, height: 630, format: 'jpeg', quality: 85 });
+const shareImage = await getImage({ src: portrait, width: 1200, height: 630, position: 'center', format: 'jpeg', quality: 85 });
 const mail = 'mailto:' + email;
 ---
 <!doctype html>
@@ -21,7 +19,7 @@ const mail = 'mailto:' + email;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
-    <meta name="theme-color" content="#faf8f2" />
+    <meta name="theme-color" content="#fcfcf9" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="canonical" href={canonical} />
     <meta property="og:type" content="website" />
@@ -29,43 +27,61 @@ const mail = 'mailto:' + email;
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={new URL(shareImage.src, Astro.site)} />
-    <meta property="og:image:alt" content="An illustration of the Himalayas above Kathmandu at sunrise" />
+    <meta property="og:image:alt" content="Portrait of Bimochan Poudel" />
+    <script is:inline>
+      try {
+        const savedTheme = localStorage.getItem('portfolio-theme');
+        if (savedTheme === 'light' || savedTheme === 'dark') document.documentElement.dataset.theme = savedTheme;
+      } catch {}
+    </script>
     <title>{title}</title>
   </head>
   <body id="top">
     <a href="#main" class="skip">Skip to content</a>
     <header class="wrap">
-      <a class="mark" href="#top" aria-label="Bimochan Poudel home">BP<span>.</span></a>
+      <a class="mark" href="#top" aria-label="Bimochan Poudel home">
+        <img src="/favicon.svg" width="52" height="52" alt="" />
+      </a>
       <nav aria-label="Main navigation">
         <a href="#work">Work</a>
         <a href="#experience">Experience</a>
+        <a href="#expertise">Expertise</a>
         <a href="#about">About</a>
       </nav>
       <a class="pill talk" href="#contact">Let’s talk <Icon name="arrow" size={17}/></a>
     </header>
     <main id="main">
       <section class="hero" aria-label="Introduction">
-        <Image class="scene scene-light" src={mountains} widths={[640, 960, 1280, 1536]} sizes="(max-width: 740px) 110vw, 69vw" quality={88} priority alt="" />
+        <div class="hero-graphic" aria-hidden="true">
+          <span class="graphic-grid"></span>
+          <span class="graphic-ring ring-large"></span>
+          <span class="graphic-ring ring-small"></span>
+          <span class="graphic-axis axis-horizontal"></span>
+          <span class="graphic-axis axis-vertical"></span>
+          <i class="graphic-dot dot-one"></i>
+          <i class="graphic-dot dot-two"></i>
+          <i class="graphic-dot dot-three"></i>
+        </div>
         <div class="wrap">
           <div class="location mono">
-            <Icon name="pin" size={17} /> Kathmandu, Nepal <time id="clock"></time>
+            <Icon name="globe" size={18} /> Kathmandu, Nepal <time id="clock"></time>
           </div>
-          <h1><span class="hero-line">Bimochan</span><span class="hero-line">Poudel<span>.</span></span></h1>
-          <p>As CTO at <a class="company" href="https://neutrotex.com/" target="_blank" rel="noopener">Neutrotex<Icon name="arrow" size={16}/></a>, I lead a team building <br class="desktop" />software for carbon reporting and travel.</p>
+          <h1>Bimochan Poudel<span>.</span></h1>
+          <p>As CTO at <a class="company" href="https://neutrotex.com/" target="_blank" rel="noopener">Neutrotex</a>, I lead a team building software for carbon reporting and travel.</p>
           <div class="actions">
-          <a class="pill primary" href="#work">View my work <Icon name="down" size={18} /></a>
-          <a class="resume-link" href="/resume.pdf" download="Bimochan-Poudel-Resume.pdf">Download résumé</a>
-          <a class="md-link" href="/md" aria-label="Read this portfolio as Markdown">Read as Markdown</a>
-            <div class="social">
-              <a href={github} aria-label="GitHub" target="_blank" rel="noopener"><Icon name="github" size={24} /></a>
-              <a href={linkedin} aria-label="LinkedIn" target="_blank" rel="noopener"><Icon name="linkedin" size={24} /></a>
-              <a href={mail} aria-label="Email Bimochan"><Icon name="mail" size={24} /></a>
-            </div>
+            <a class="pill primary" href="#work">View my work <Icon name="down" size={18} /></a>
+            <a class="resume-link" href="/resume.pdf" download="Bimochan-Poudel-Resume.pdf">Download résumé <Icon name="download" size={18}/></a>
+          </div>
+          <div class="social">
+            <a href={github} aria-label="GitHub" target="_blank" rel="noopener"><Icon name="github" size={21} /></a>
+            <a href={linkedin} aria-label="LinkedIn" target="_blank" rel="noopener"><Icon name="linkedin" size={21} /></a>
+            <a href={mail} aria-label="Email Bimochan"><Icon name="mail" size={22} /></a>
+            <a class="md-link" href="/md" aria-label="Read this portfolio as Markdown" title="Read as Markdown"><Icon name="markdown" size={26}/></a>
           </div>
         </div>
       </section>
-      <section class="wrap section expertise" id="expertise">
-        <div class="section-head"><h2>How I help teams build</h2></div>
+      <section class="wrap section split" id="expertise">
+        <h2>Expertise</h2>
         <div class="expertise-grid">
           {expertise.map(group => <article><h3>{group.title}</h3><ul>{group.items.map(item => <li>{item}</li>)}</ul></article>)}
         </div>
@@ -78,11 +94,11 @@ const mail = 'mailto:' + email;
             <button aria-label="Grid view" aria-pressed="false" data-view="grid"><Icon name="grid" size={18}/></button>
           </div>
         </div>
-        <div id="projects">
+        <div id="projects" class="as-list">
           {work.map(project => (
             <a class="project" href={project.link} target="_blank" rel="noopener">
-              <div class="preview" style={{backgroundColor: project.color}}>
-                <Image src={project.image} alt="" widths={[480, 800, 1200]} sizes="(max-width: 740px) 84vw, 28vw" />
+              <div class:list={['preview', { trail: project.title === 'Nepscape' }]} style={{backgroundColor: project.color}}>
+                <Image src={project.image} alt="" widths={[320, 640, 960, 1440]} sizes={project.title === 'Nepscape' ? '110vw' : '(max-width: 760px) 90vw, 44vw'} />
               </div>
               <div class="project-title">
                 <h3>{project.title}</h3>
@@ -128,8 +144,10 @@ const mail = 'mailto:' + email;
         </div>
       </section>
     </main>
-    <a class="whatsapp-float" href="https://wa.me/9779818238323" target="_blank" rel="noopener" aria-label="Message Bimochan on WhatsApp">WA</a>
-    <a class="back-to-top-float" href="#top" aria-label="Back to top">↑</a>
+    <div class="floating-actions" aria-label="Quick actions">
+      <a class="floating-action whatsapp-action" href="https://wa.me/9779818238323" target="_blank" rel="noopener" aria-label="Message Bimochan on WhatsApp">WA</a>
+      <a class="floating-action top-action" href="#top" aria-label="Back to top">↑</a>
+    </div>
     <footer id="contact">
       <div class="wrap">
         <a href={mail} class="contact-title">Let’s talk<Icon name="arrow" size={90}/></a>
@@ -138,16 +156,40 @@ const mail = 'mailto:' + email;
           <button id="copy" aria-label="Copy email address" hidden><Icon name="copy" /><Icon name="check" /></button>
           <span role="status"></span>
         </div>
+        <div class="theme-switch" role="group" aria-label="Color theme">
+          <button type="button" data-theme-choice="system" aria-pressed="true">System</button>
+          <button type="button" data-theme-choice="light" aria-pressed="false">Light</button>
+          <button type="button" data-theme-choice="dark" aria-pressed="false">Dark</button>
+        </div>
         <div class="bottom">
           <span>© {new Date().getFullYear()} Bimochan Poudel</span>
           <a href={github} target="_blank" rel="noopener">GitHub <Icon name="arrow" size={15}/></a>
           <a href={linkedin} target="_blank" rel="noopener">LinkedIn <Icon name="arrow" size={15}/></a>
+          <a href="/md">Read as Markdown</a>
           <a href="#top">Back to top <Icon name="down" size={16}/></a>
         </div>
       </div>
     </footer>
     <script>
       const clock = document.querySelector('time')!;
+      const themeButtons = document.querySelectorAll<HTMLButtonElement>('[data-theme-choice]');
+      const savedTheme = localStorage.getItem('portfolio-theme');
+      const activeTheme = savedTheme === 'light' || savedTheme === 'dark' ? savedTheme : 'system';
+      const themeSwitch = document.querySelector<HTMLElement>('.theme-switch')!;
+      themeSwitch.dataset.active = activeTheme;
+      themeButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.themeChoice === activeTheme)));
+      themeButtons.forEach(button => button.addEventListener('click', () => {
+        const choice = button.dataset.themeChoice!;
+        if (choice === 'system') {
+          document.documentElement.removeAttribute('data-theme');
+          localStorage.removeItem('portfolio-theme');
+        } else {
+          document.documentElement.dataset.theme = choice;
+          localStorage.setItem('portfolio-theme', choice);
+        }
+        themeSwitch.dataset.active = choice;
+        themeButtons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+      }));
       const formatter = new Intl.DateTimeFormat('en-US', {
         timeZone: 'Asia/Kathmandu', hour: 'numeric', minute: '2-digit', hour12: true,
       });
@@ -167,8 +209,6 @@ const mail = 'mailto:' + email;
         projects.classList.toggle('as-list', button.dataset.view === 'list');
         buttons.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
       }));
-      projects.classList.add('as-list');
-      buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === 'list')));
 
       const copy = document.querySelector<HTMLButtonElement>('#copy')!;
       const feedback = document.querySelector<HTMLElement>('[role=status]')!;

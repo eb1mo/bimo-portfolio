@@ -1,14 +1,19 @@
 ---
 import { work, experience, education, certifications, expertise, email, linkedin, github } from '../content';
 import '../md.css';
-import '@fontsource-variable/newsreader/standard.css';
+import '@fontsource-variable/dm-sans';
 import '@fontsource/ibm-plex-mono/latin-400.css';
 ---
 <!doctype html>
 <html lang="en">
-  <head><meta charset="utf-8" /><meta name="viewport" content="width=device-width" /><meta name="description" content="Markdown view of Bimochan Poudel's portfolio" /><title>Bimochan Poudel | Markdown Portfolio</title></head>
+  <head><meta charset="utf-8" /><meta name="viewport" content="width=device-width" /><meta name="description" content="Markdown view of Bimochan Poudel's portfolio" /><link rel="icon" href="/favicon.svg" type="image/svg+xml" /><title>Bimochan Poudel | Markdown Portfolio</title><script is:inline>
+    try {
+      const savedTheme = localStorage.getItem('portfolio-theme');
+      if (savedTheme === 'light' || savedTheme === 'dark') document.documentElement.dataset.theme = savedTheme;
+    } catch {}
+  </script></head>
   <body><main>
-    <nav><a href="/">visual portfolio</a><span><a href="/portfolio.md" download="Bimochan-Poudel-Portfolio.md">download .md</a> · view: markdown</span></nav>
+    <nav><a href="/">← visual portfolio</a><span><button id="copy-md" type="button">copy .md</button> · view: markdown</span></nav>
     <article>
       <p class="muted"># PORTFOLIO.md</p>
       <h1>Bimochan Poudel</h1>
@@ -23,5 +28,17 @@ import '@fontsource/ibm-plex-mono/latin-400.css';
       <h2>## Certificates and training</h2><ul>{certifications.map(item => <li>{item.url ? <a href={item.url}>{item.title}</a> : item.title}</li>)}</ul>
       <h2>## Contact</h2><p><a href={'mailto:' + email}>{email}</a><br /><a href={linkedin}>LinkedIn</a> · <a href={github}>GitHub</a></p>
     </article>
-  </main></body>
+  </main><script>
+    const copyMarkdown = document.querySelector<HTMLButtonElement>('#copy-md')!;
+    copyMarkdown.addEventListener('click', async () => {
+      try {
+        const markdown = await fetch('/portfolio.md').then(response => response.text());
+        await navigator.clipboard.writeText(markdown);
+        copyMarkdown.textContent = 'copied';
+      } catch {
+        copyMarkdown.textContent = 'copy unavailable';
+      }
+      window.setTimeout(() => { copyMarkdown.textContent = 'copy .md'; }, 2600);
+    });
+  </script></body>
 </html>

@@ -80,7 +80,7 @@ export const work = [
 
 export const experience = [
   {
-    company: 'Neutrotex',
+    company: 'Neutrotex IT Solutions',
     title: 'Chief Technology Officer',
     period: 'Aug 2025 – Present',
     description: 'Since August 2025, I have led engineering and product delivery for our web and sustainability platforms while working directly on the software with our team.',
@@ -114,6 +114,7 @@ export const experience = [
     title: 'Web, content and design projects',
     period: '2018 – 2024',
     description: 'Alongside formal roles, I built websites and small applications, created digital content and graphics, and developed practical client and production experience across different kinds of work.',
+    portfolioOnly: true,
   },
 ];
 

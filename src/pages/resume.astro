@@ -2,8 +2,26 @@
 import { work, experience, education, certifications, email, linkedin, github } from '../content';
 import '../resume.css';
 import '@fontsource-variable/dm-sans';
-import '@fontsource-variable/newsreader/standard.css';
 const phone = '+977 9845802154';
+const resumeExperience = experience.filter(item => !item.portfolioOnly);
+const skillGroups = [
+  {
+    title: 'Leadership and delivery',
+    skills: ['Technical leadership', 'Product delivery', 'Solution architecture', 'Troubleshooting'],
+  },
+  {
+    title: 'Product development',
+    skills: ['JavaScript and TypeScript', 'Python', 'React and Next.js', 'MongoDB'],
+  },
+  {
+    title: 'Systems and operations',
+    skills: ['IT infrastructure', 'networking', 'Linux', 'database management', 'AWS and cybersecurity fundamentals'],
+  },
+  {
+    title: 'Communication and growth',
+    skills: ['Website creation', 'Content structure and search strategy', 'Visual communication'],
+  },
+];
 ---
 <!doctype html>
 <html lang="en">
@@ -23,9 +41,17 @@ const phone = '+977 9845802154';
         <h2>Professional Summary</h2>
         <p>Software engineer and CTO with experience leading product delivery, building web platforms, supporting IT infrastructure, and working across sustainability, environmental assessment, tourism, and business software. Hands-on with product development, technical operations, troubleshooting, and cross-functional delivery.</p>
       </section>
-      <section>
+      <section class="experience">
         <h2>Experience</h2>
-        {experience.map(item => <article><div class="heading"><h3>{item.title} | {item.company}</h3><span>{item.period}</span></div><p>{item.description}</p></article>)}
+        {resumeExperience.map(item => <article><div class="heading"><h3>{item.title} | {item.company}</h3><span>{item.period}</span></div><p>{item.description}</p></article>)}
+      </section>
+      <section>
+        <h2>Skills</h2>
+        <ul class="skill-groups">
+          {skillGroups.map(group => (
+            <li><strong>{group.title}:</strong> {group.skills.join(', ')}</li>
+          ))}
+        </ul>
       </section>
       <section>
         <h2>Education</h2>
@@ -33,15 +59,19 @@ const phone = '+977 9845802154';
       </section>
       <section>
         <h2>Selected Projects</h2>
-        <ul class="projects">{work.slice(0, 4).map(item => <li><strong>{item.title}</strong> | {item.summary}</li>)}</ul>
+        <ul class="projects">
+          {work.slice(0, 4).map(item => (
+            <li><strong><a href={item.link}>{item.title}</a></strong> | {item.summary}</li>
+          ))}
+        </ul>
       </section>
       <section>
         <h2>Certifications and Training</h2>
-        <ul class="columns">{certifications.map(item => <li>{item.title}</li>)}</ul>
-      </section>
-      <section>
-        <h2>Skills</h2>
-        <p>Technical leadership | Web development | Product delivery | IT infrastructure | Troubleshooting | Networking | Linux | Cybersecurity fundamentals | Database management | JavaScript | TypeScript | Python | React | Next.js | MongoDB | AWS fundamentals | Content and visual design</p>
+        <ul class="certifications">
+          {certifications.map(item => (
+            <li>{item.url ? <a href={item.url}>{item.title}</a> : item.title}</li>
+          ))}
+        </ul>
       </section>
     </main>
   </body>

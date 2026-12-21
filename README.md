@@ -1,25 +1,63 @@
 # Bimochan Poudel
 
-A static Astro portfolio with locally hosted images and fonts. Built and tested with Node.js 24.
+Software engineer and Chief Technology Officer at Neutrotex in Kathmandu, Nepal.
 
-## Development
+## Current role
 
-Run `npm ci` and `npm run dev`. Astro prints the local URL. Run `npm run build:static` (or `npm run build`) to generate the deployable static site in `dist/`. Upload the contents of `dist/` to any static web host, or connect the repository to a host that supports Astro and use `npm run build:static` as its build command with `dist` as the publish directory. The canonical domain is configured in `astro.config.mjs`.
+CTO at Neutrotex since August 2025. I lead engineering and product delivery across web and sustainability platforms.
 
-With Chrome installed and the site running at http://127.0.0.1:4321, run `npm test`. Set `TEST_URL` to test another local port. The tests check responsive layouts, image loading, navigation, project views, disclosure controls, the clock and the copy button. Screenshots go to `.test-output/`.
+## While at Neutrotex
 
-## Editing
+- CarbonRP (2025): Carbon tracking, Net Zero planning and ESG reporting for SMEs.
+- Nepscape (2026): Map-based trekking discovery and guide platform for Nepal.
+- YatraX (2026): Seasonal booking platform for lived Nepal travel experiences.
+- Messenger Nepal (2026): Bulk SMS platform for NTC and Ncell.
+- EIA Tool (2025): Environmental assessment workspace with shared Google Docs reporting.
+- Bhumi Bank (2026): Banking website with content management system.
+- Phoenix Books (2026): BookERP pilot for publishing operations, inventory, sales and accounts.
+- Our Destiny (2025): Employment services site for demands, applications and available workers.
 
-- `src/content.ts` contains project links, images, job history and contact details.
-- `src/pages/index.astro` contains the introduction, biography, metadata and browser interactions.
-- `src/style.css` defines the typography, palette and responsive layouts.
-- `astro.config.mjs` sets the canonical domain to match the existing www site.
+## Experience
 
-## Sources and attribution
+- Chief Technology Officer, Neutrotex. Aug 2025 to present.
+- Head of Information Technology, Goma Engineering Consultation. Feb 2025 to present.
+- Operations Manager, Kohana Nepal. Jul 2024 to Jan 2025.
+- IT Support Engineer, EDAP Technologies. Dec 2023 to Jul 2024.
+- IT Assistant, Prime College. Jun 2022 to Mar 2023.
+- Independent and freelance web, content and design projects. 2018 to 2024.
 
-- [Existing portfolio](https://www.bimochanpoudel.com.np/) for prior roles, studies, personal projects and contact links.
-- [Neutrotex team](https://neutrotex.com/about-us) for the current role and portrait.
-- [Neutrotex portfolio](https://neutrotex.com/portfolio) for team project previews and case studies. Cards link to the company's reports. Confirm personal involvement and permission to publish the images before deploying.
-- [Illustration and generation prompt](notes/artwork.md).
+## Education
 
-LinkedIn is included as a profile link. The work history is selective. The existing PDF résumé predates the CTO role and is excluded from the build.
+- BSc. CSIT, Prime College, Kathmandu. 73%, 2026 (2083 BS).
+- +2 Science, Aroma College, Chitwan. GPA 3.26, 2021 (2078 BS).
+- SEE, Small Heaven School, Chitwan. GPA 3.7, 2019 (2075 BS).
+
+## Expertise
+
+### Technology and delivery
+
+- Solution architecture for monoliths, modular systems, APIs, integrations and cloud deployments.
+- Web product development with JavaScript, TypeScript, React, Next.js, Python and MongoDB.
+- DevOps foundations, deployment workflows, Linux operations, troubleshooting and security fundamentals.
+- Agentic coding workflows and practical AI-assisted research, implementation and iteration.
+
+### Web presence and growth
+
+- Website creation, content structure, performance, accessibility and search-friendly implementation.
+- SEO, AEO and GEO foundations, local search and Google Business Profile optimization.
+- Content strategy, visual communication, social outreach and marketing-minded product presentation.
+
+## Certificates and training
+
+- [Introduction to Agile Development and Scrum](https://www.coursera.org/account/accomplishments/verify/EJUVXKJC46CQ)
+- [AWS Cloud Practitioner Essentials](https://www.coursera.org/account/accomplishments/verify/KVA5G14TW62U)
+- [AWS Fundamentals Lab Series](https://www.coursera.org/account/accomplishments/verify/G43ARSGAKE4O)
+- [Introduction to Linux (LFS 101), Linux Foundation](https://www.credly.com/badges/4aded105-068d-4659-aa82-7a1079c08e36/)
+- IT Essentials, Cisco Networking Academy
+- Cybersecurity Workshop, BugV
+
+## Contact
+
+- Email: poudelbimochan2060@gmail.com
+- LinkedIn: https://www.linkedin.com/in/bimochan/
+- GitHub: https://github.com/eb1mo
